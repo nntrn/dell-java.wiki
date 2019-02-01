@@ -1,5 +1,0 @@
-Austin Coding Academy
-
-Segment 2 of our Software Engineering Curriculum will enable students to begin entry level software developer positions using technologies such as Java, Spring, React.js, SQL, C#, and .NET. This curriculum is project-based, meaning students will be asked to use the concepts they are learning in their own projects. To ensure a high-level of learning, we structured our curriculum around several resources including our own textbooks and tutorials by Pivotal.
-
-We'll start with Java. Java is a programming language and computing platform first released by Sun Microsystems in 1995. There are lots of applications and websites that will not work unless you have Java installed, and more are created every day. Java is fast, secure, and reliable. From laptops to datacenters, game consoles to scientific supercomputers, cell phones to the Internet, Java is everywhere!
