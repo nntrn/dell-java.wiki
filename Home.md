@@ -1,1 +1,3 @@
-Segment 2 of our Software Engineering Curriculum will enable students to begin entry level software developer positions using technologies such as Java, Spring, React.js, SQL, C#, and .NET. This curriculum is project-based, meaning students will be asked to use the concepts they are learning in their own projects. To ensure a high-level of learning, we structured our curriculum around several resources including our own textbooks and tutorials by Pivotal.
+Segment 2 of the Software Engineering Curriculum will enable students to begin entry level software developer positions using technologies such as Java, Spring, React.js, SQL, C#, and .NET. 
+
+This curriculum is project-based, meaning students will be asked to use the concepts they are learning in their own projects. To ensure a high-level of learning, we structured our curriculum around several resources including our own textbooks and tutorials by Pivotal.
